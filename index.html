@@ -108,7 +108,7 @@
   .hero-name { font-family: 'Playfair Display', serif; font-size: clamp(2.2rem, 5.5vw, 5rem); font-weight: 400; line-height: 1.1; color: var(--white); margin-bottom: 1.5rem; opacity: 0; transform: translateY(20px); animation: slideUp 0.8s 1.4s forwards; }
   .hero-name em { font-style: italic; color: var(--accent); }
   .hero-tagline { font-size: 1rem; color: var(--muted); max-width: 480px; margin-bottom: 3rem; line-height: 1.9; font-weight: 300; opacity: 0; animation: slideUp 0.8s 1.7s forwards; min-height: 3.6rem; }
-  .hero-ctas { display: flex; gap: 1rem; align-items: center; opacity: 0; animation: slideUp 0.8s 2s forwards; }
+  .hero-ctas { display: flex; flex-wrap: wrap; gap: 1rem; align-items: center; opacity: 0; animation: slideUp 0.8s 2s forwards; }
   @keyframes slideUp { to { opacity: 1; transform: translateY(0); } }
 
   .btn-primary { background: var(--accent); color: #0d0d0d; padding: 0.75rem 2rem; font-size: 0.75rem; letter-spacing: 0.15em; text-transform: uppercase; text-decoration: none; font-weight: 500; transition: background 0.3s, transform 0.2s, box-shadow 0.3s; font-family: 'Inter', sans-serif; display: inline-block; position: relative; overflow: hidden; }
@@ -348,6 +348,7 @@
     <div class="hero-ctas">
       <a href="#contact" class="btn-primary">Invite to Speak</a>
       <a href="#radar" class="btn-ghost">See <strong>Frameworks</strong></a>
+      <a href="https://uitm-pulse-dashboard.ayzort.chatgpt.site/" class="btn-ghost" target="_blank" rel="noopener noreferrer" aria-label="Open Dr Fid UiTM Pulse in a new tab">Dr Fid UiTM Pulse</a>
     </div>
   </div>
   <div class="hero-portrait-wrap">
